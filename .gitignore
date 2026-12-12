@@ -1,3 +1,4 @@
-paper
-docs
-output
+paper/
+docs/
+output/
+__pycache__/
